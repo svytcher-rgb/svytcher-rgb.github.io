@@ -1,0 +1,62 @@
+[
+  {
+    "id": "altai",
+    "name": "Алтайский край",
+    "file": "altai.json"
+  },
+  {
+    "id": "novosibirsk",
+    "name": "Новосибирская область",
+    "file": "novosibirsk.json"
+  },
+  {
+    "id": "tomsk",
+    "name": "Томская область",
+    "file": "tomsk.json"
+  },
+  {
+    "id": "moscow",
+    "name": "Москва",
+    "file": "moscow.json"
+  },
+  {
+    "id": "spb",
+    "name": "Санкт-Петербург",
+    "file": "spb.json"
+  },
+  {
+    "id": "krasnoyarsk",
+    "name": "Красноярский край",
+    "file": "krasnoyarsk.json"
+  },
+  {
+    "id": "irkutsk",
+    "name": "Иркутская область",
+    "file": "irkutsk.json"
+  },
+  {
+    "id": "kemerovo",
+    "name": "Кемеровская область — Кузбасс",
+    "file": "kemerovo.json"
+  },
+  {
+    "id": "omsk",
+    "name": "Омская область",
+    "file": "omsk.json"
+  },
+  {
+    "id": "altai-rep",
+    "name": "Республика Алтай",
+    "file": "altai-rep.json"
+  },
+  {
+    "id": "tyva",
+    "name": "Республика Тыва",
+    "file": "tyva.json"
+  },
+  {
+    "id": "khakassia",
+    "name": "Республика Хакасия",
+    "file": "khakassia.json"
+  }
+]
